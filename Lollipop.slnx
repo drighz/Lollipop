@@ -1,3 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="nuget.config" />
+  </Folder>
   <Project Path="Lollipop.DAL/Lollipop.DAL.csproj" />
+  <Project Path="Lollipop.DLL/Lollipop.DLL.csproj" />
 </Solution>
